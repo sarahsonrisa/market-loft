@@ -277,8 +277,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     letter-spacing: -0.04em;
     line-height: 1.1;
     color: #fff;
-    font-size: clamp(48px, 8vw, 96px);
-    max-width: 860px;
+    font-size: clamp(40px, 6vw, 80px);
+    max-width: 1000px;
     margin-bottom: 28px;
   }
   .hero-headline .accent {
@@ -428,12 +428,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .service-toggle {
     width: 20px; height: 20px;
-    border: 1px solid var(--dk-border);
+    border: 1px solid var(--cyan);
     border-radius: 50%;
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0;
     transition: background 0.15s, border-color 0.15s;
-    color: var(--dk-body);
+    color: var(--cyan);
     font-size: 14px;
   }
   .service-item.open .service-toggle {
@@ -920,7 +920,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <span class="t-mono-sm" style="color:rgba(255,255,255,0.7)">Go-to-market leadership</span>
         </div>
         <h1 class="hero-headline">
-          Strategy, execution, and all<br>the work in between.
+          Strategy, execution,<br><span class="accent">and all the work in between.</span>
         </h1>
         <p class="hero-sub">
           Senior go-to-market strategy and execution for construction tech, proptech, and B2B startups. Marketing, sales, and operations — we get in the room, do the work, and stay in it with you.
@@ -978,10 +978,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="services-list reveal">
 
-        <div class="service-item open">
+        <div class="service-item">
           <div class="service-header" onclick="toggleService(this)">
             <span class="service-label">GTM Strategy & Leadership</span>
-            <span class="service-toggle">−</span>
+            <span class="service-toggle">+</span>
           </div>
           <div class="service-body">
             <p>The strategic layer most early-stage companies are missing. We own go-to-market strategy end-to-end — from positioning and ICP development to demand generation, executive alignment, and team direction. This isn't a strategy deck handed off and forgotten. We stay in it.</p>
@@ -1261,8 +1261,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <div style="background:var(--aubergine); padding:32px;">
-        <h3 style="font-family:'Schibsted Grotesk',system-ui,sans-serif; font-weight:700; font-size:16px; letter-spacing:-0.02em; color:var(--dk-headline); margin-bottom:10px;">What kinds of companies do you work with?</h3>
-        <p style="font-size:14px; line-height:1.7; color:var(--dk-body);">Primarily construction tech, proptech, and B2B SaaS companies at the seed through Series B stage. We work with founders and leadership teams who need senior GTM expertise without the overhead of a full-time executive hire. Industry matters — our construction tech experience means we already know the buyers, the sales cycles, the trade shows, and the competitive dynamics before day one.</p>
+        <h3 style="font-family:'Schibsted Grotesk',system-ui,sans-serif; font-weight:700; font-size:16px; letter-spacing:-0.02em; color:var(--dk-headline); margin-bottom:10px;">What kinds of companies do you work with, and what industries do you specialize in?</h3>
+        <p style="font-size:14px; line-height:1.7; color:var(--dk-body);">Construction tech, proptech, and B2B SaaS companies at the seed through Series B stage are our primary focus. Our team has 15+ years of combined experience in construction tech across Autodesk, Pype, and ConCntric — which means we already know the buyers, the sales cycles, the trade shows, and the competitive dynamics before day one. We're not learning your industry on your dime. We also work with early-stage B2B SaaS companies outside of construction tech — our GTM frameworks, ICP development, and sales enablement capabilities apply broadly at the seed through Series B stage. In all cases, we work with founders and leadership teams who need senior GTM expertise without the overhead of a full-time executive hire.</p>
       </div>
 
       <div style="background:var(--aubergine); padding:32px;">
@@ -1283,11 +1283,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div style="background:var(--aubergine); padding:32px;">
         <h3 style="font-family:'Schibsted Grotesk',system-ui,sans-serif; font-weight:700; font-size:16px; letter-spacing:-0.02em; color:var(--dk-headline); margin-bottom:10px;">Do we need to have marketing in place already to work with you?</h3>
         <p style="font-size:14px; line-height:1.7; color:var(--dk-body);">No — and that's intentional. Some clients come to us with nothing and need everything built from scratch. Some have a solo marketer who's stretched thin and needs senior direction. Some have a team in place and just need experienced leadership at the top. We scope every engagement around where you actually are, not where we wish you were. Wherever you're starting from, we start there too.</p>
-      </div>
-
-      <div style="background:var(--aubergine); padding:32px;">
-        <h3 style="font-family:'Schibsted Grotesk',system-ui,sans-serif; font-weight:700; font-size:16px; letter-spacing:-0.02em; color:var(--dk-headline); margin-bottom:10px;">What industries do you specialize in?</h3>
-        <p style="font-size:14px; line-height:1.7; color:var(--dk-body);">Construction tech and proptech are our primary verticals — preconstruction software, construction management platforms, construction tech SaaS. Our team has 15+ years of combined experience in this space across Autodesk, Pype, and ConCntric, which means we're not learning your industry on your dime. We also work with early-stage B2B SaaS companies outside of construction tech — our GTM frameworks, ICP development, and sales enablement capabilities apply broadly at the seed through Series B stage.</p>
       </div>
 
       <div style="background:var(--aubergine); padding:32px;">
@@ -1375,12 +1370,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1.5" stroke="#A79FB3" stroke-width="1.2"/><path d="M2 6l6 4 6-4" stroke="#A79FB3" stroke-width="1.2"/></svg>
             </div>
             <span class="t-body">info@market-loft.com</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:12px;">
-            <div style="width:36px;height:36px;border-radius:var(--radius);border:1px solid var(--dk-border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#A79FB3" stroke-width="1.2"/><path d="M8 4.5v3.75l2.5 1.5" stroke="#A79FB3" stroke-width="1.2" stroke-linecap="round"/></svg>
-            </div>
-            <span class="t-body">Response within 48 hours</span>
           </div>
           <div style="display:flex; align-items:center; gap:12px;">
             <div style="width:36px;height:36px;border-radius:var(--radius);border:1px solid var(--dk-border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
