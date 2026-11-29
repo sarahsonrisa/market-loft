@@ -1,16 +1,14 @@
-<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#D946EF;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#6D28D9;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#67E8F9;stop-opacity:1" />
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D946EF"/>
+      <stop offset="46%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="8" fill="url(#grad)"/>
-  <!-- Circle -->
-  <circle cx="32" cy="32" r="18" fill="none" stroke="white" stroke-width="1.5"/>
-  <!-- Star (5-pointed) -->
-  <g transform="translate(32, 32)">
-    <polygon points="0,-12 3.6,-3.6 12,-1.2 7.2,4.8 9.6,13.2 0,8.4 -9.6,13.2 -7.2,4.8 -12,-1.2 -3.6,-3.6" fill="white" stroke="white" stroke-width="0.5"/>
+  <rect width="64" height="64" rx="12" fill="url(#bg)"/>
+  <g transform="translate(32 32) scale(0.2157) translate(-120.86 -112.66)" fill="none" stroke="#fff" stroke-linejoin="miter">
+    <circle cx="120.695" cy="112.496" r="83.95" stroke-width="7"/>
+    <path transform="matrix(3.392649 0 0 3.392649 18.858022 10.661375)" stroke-width="3" d="M 30.059647 0.0595129 C 31.660074 19.059693 41.059993 28.459613 60.060174 30.06004 C 41.059993 31.660467 31.660074 41.060387 30.059647 60.060567 C 28.460371 41.060387 19.060451 31.660467 0.0602708 30.06004 C 19.060451 28.459613 28.460371 19.059693 30.059647 0.0595129 Z"/>
   </g>
 </svg>
